@@ -70,7 +70,7 @@ I enjoy designing APIs, working with databases, analyzing datasets, and building
 ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![AWS](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=aws&logoColor=white)
+![AWS](https://img.shields.io/badge/aws-%23F24E1E.svg?style=for-the-badge&logo=aws&logoColor=white)
 
 ---
 
